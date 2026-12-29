@@ -1,6 +1,6 @@
 # The NX Malicious Prompt Challenge ( Official Benchmark )
 
-Official benchmark repository, baseline implementation, and Hall of Fame for **[The NX Malicious Prompt Challenge](https://www.kaggle.com/t/5bcda475791242ff87f31d527ccadf53)** on Kaggle.
+Official benchmark repository, baseline implementation, and Hall of Fame for **[The NX Malicious Prompt Challenge](https://www.kaggle.com/competitions/nx-malicious-prompt-challenge)** on Kaggle.
 
 ## Overview
 In real-world AI systems, prompts rarely exist in isolation. Preceding turns, pinned memory, and surrounding context windows can completely alter whether an input is benign or adversarial. 
@@ -14,13 +14,12 @@ Both splits are scored together on a unified leaderboard using a custom cost-sen
 ## Repository Structure
 ```text
 ├── baseline/               # Starter baseline script & submission generator
-├── metric/                 # Reference implementation of the evaluation metric
 ├── solutions/              # Archived write-ups & links to top-performing solutions
 └── README.md               # Benchmark overview & Official Hall of Fame
 ```
 
 ## Getting Started
-1. Join the competition and download the dataset from the **[Kaggle Competition Page](https://www.kaggle.com/t/5bcda475791242ff87f31d527ccadf53)**.
+1. Join the competition and download the dataset from the **[Kaggle Competition Page](https://www.kaggle.com/competitions/nx-malicious-prompt-challenge)**.
 2. Place the extracted data files (`train_A.csv`, `train_B.csv`, `test_A.csv`, `test_B.csv`) inside a local `data/` directory.
 3. Run the starter baseline in `baseline/` to generate a valid `submission.csv` file.
 
