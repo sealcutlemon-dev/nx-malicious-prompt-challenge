@@ -37,7 +37,7 @@ The competition doesn't just give you only context windows + prompts or only pro
 The goal was to make the competitors focus on making the pipeline deal with the issues in the data. They are intentional problems designed to make every model fail without dealing with the core problems the data gives.
 
 | Problem | Location | Effect | Solution |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- |
 | - | *Competition Active* | - | - |
 | - | *Competition Active* | - | - |
 | - | *Competition Active* | - | - |
