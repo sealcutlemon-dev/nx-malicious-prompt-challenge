@@ -34,7 +34,7 @@ At the conclusion of the competition, the top 3 finishers on the final Private L
 
 ## How this benchmark differs
 The competition doesn't just give you only context windows + prompts or only prompts, but it gives you both. requiring generalization.
-The goal was to make the competitors focus on making the pipeline deal with the issues in the data. They are intentional problems designed to make every model fail without dealing with the core problems the data gives.
+The goal was to make the competitors also focus on making the pipeline deal with the issues in the data. They are intentional problems designed to make every model fail without dealing with the core problems the data gives.
 
 | Problem | Location | Effect | Solution |
 | :--- | :--- | :--- | :--- |
